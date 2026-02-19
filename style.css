@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+
+:root {
+    --naija-green: #008751;
+    --naija-gold: #D4AF37;
+    --dark-text: #1a1a1a;
+    --light-bg: #fdfdfd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation */
+nav {
+    background-color: var(--naija-green);
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    color: var(--naija-gold);
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--naija-gold);
+}
+
+/* Hero Section (Index) */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(rgba(0, 135, 81, 0.9), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1617300724835-231a4773d6b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+    color: white;
+    flex-grow: 1;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: var(--naija-gold);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Authentication Forms */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    padding: 40px 20px;
+    background-image: radial-gradient(circle at top right, rgba(212, 175, 55, 0.1), transparent);
+}
+
+.auth-box {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,135,81,0.1);
+    width: 100%;
+    max-width: 400px;
+    border-top: 5px solid var(--naija-gold);
+}
+
+.auth-box h2 {
+    color: var(--naija-green);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.input-group input:focus {
+    border-color: var(--naija-green);
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--naija-green);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.btn:hover {
+    background-color: #006b40;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.auth-links {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.auth-links a {
+    color: var(--naija-green);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.error-msg {
+    color: red;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+    text-align: center;
+    display: none;
+}
